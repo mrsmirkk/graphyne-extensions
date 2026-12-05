@@ -1,0 +1,23 @@
+# Checks the catalog on every push and pull request: the entries, and that every package
+# downloads, matches its SHA-256 and is the extension its entry says.
+name: Check the catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check extensions.json
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check
+        run: python3 scripts/check.py
