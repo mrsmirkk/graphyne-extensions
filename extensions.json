@@ -1,4 +1,38 @@
 {
   "schema": 1,
-  "extensions": []
+  "extensions": [
+    {
+      "id": "nord-theme",
+      "name": "Nord Theme",
+      "version": "1.0.0",
+      "description": "An arctic, north-bluish colour theme for the interface and code, after the Nord palette (nordtheme.com).",
+      "author": "Graphyne examples",
+      "homepage": "https://github.com/mrsmirkk/graphyne/tree/main/extensions/nord-theme",
+      "downloads": {
+        "any": {
+          "url": "https://github.com/mrsmirkk/graphyne-extensions/releases/download/nord-theme-1.0.0/nord-theme-1.0.0.zip",
+          "sha256": "ee2fbce90acf578b99e96a6c7c0f7d41c0bada92ed5987b31efbb373580adcaf",
+          "size": 1489
+        }
+      }
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "version": "0.1.0",
+      "description": "Zig language support: syntax highlighting (tree-sitter-zig grammar), the zls language server and Run (zig run).",
+      "author": "Graphyne examples",
+      "homepage": "https://github.com/mrsmirkk/graphyne/tree/main/extensions/zig",
+      "permissions": [
+        "native"
+      ],
+      "downloads": {
+        "windows-x64": {
+          "url": "https://github.com/mrsmirkk/graphyne-extensions/releases/download/zig-0.1.0/zig-0.1.0-windows-x64.zip",
+          "sha256": "f5e472f195203a5096c2eca906f5289a91ee3f925c8569644a2829f2548260cf",
+          "size": 108002
+        }
+      }
+    }
+  ]
 }
