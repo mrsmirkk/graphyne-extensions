@@ -1,0 +1,13 @@
+[package]
+name = "graphyne-elixir-grammar"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+tree-sitter-elixir = "0.3"
+
+[workspace]

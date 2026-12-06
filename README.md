@@ -3,7 +3,8 @@
 The catalog of the **Gallery** on [Graphyne](https://github.com/mrsmirkk/graphyne)'s Plugins page.
 Graphyne reads [`extensions.json`](extensions.json) from here; the packages themselves are zips
 anywhere on the web over https — ours are in this repository's
-[Releases](https://github.com/mrsmirkk/graphyne-extensions/releases).
+[Releases](https://github.com/mrsmirkk/graphyne-extensions/releases), and their sources in
+[`extensions/`](extensions).
 
 ## Installing
 

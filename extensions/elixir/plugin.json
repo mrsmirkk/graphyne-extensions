@@ -1,0 +1,7 @@
+{
+  "name": "Elixir",
+  "version": "1.0.0",
+  "description": "Elixir language support: syntax highlighting (tree-sitter-elixir grammar), ElixirLS and Run (elixir).",
+  "author": "Graphyne",
+  "permissions": ["native"]
+}

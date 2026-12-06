@@ -1,0 +1,7 @@
+{
+  "name": "CMake",
+  "version": "1.0.0",
+  "description": "CMake support for CMakeLists.txt and .cmake files: syntax highlighting (tree-sitter-cmake grammar) and the cmake-language-server.",
+  "author": "Graphyne",
+  "permissions": ["native"]
+}

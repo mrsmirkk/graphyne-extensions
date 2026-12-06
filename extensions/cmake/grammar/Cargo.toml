@@ -1,0 +1,13 @@
+[package]
+name = "graphyne-cmake-grammar"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+tree-sitter-cmake = "0.7"
+
+[workspace]

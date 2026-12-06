@@ -1,0 +1,7 @@
+{
+  "name": "Protocol Buffers",
+  "version": "1.0.0",
+  "description": "Protocol Buffers (.proto) support: syntax highlighting (tree-sitter-proto grammar) and the buf language server.",
+  "author": "Graphyne",
+  "permissions": ["native"]
+}
