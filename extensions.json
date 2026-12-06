@@ -33,6 +33,91 @@
           "size": 108002
         }
       }
+    },
+    {
+      "id": "gruvbox-theme",
+      "name": "Gruvbox Theme",
+      "version": "1.0.0",
+      "description": "Gruvbox Dark: warm, retro colours for the interface and code, after the Gruvbox palette by Pavel Pertsev.",
+      "author": "Graphyne",
+      "homepage": "https://github.com/mrsmirkk/graphyne-extensions/tree/main/extensions/gruvbox-theme",
+      "downloads": {
+        "any": {
+          "url": "https://github.com/mrsmirkk/graphyne-extensions/releases/download/gruvbox-theme-1.0.0/gruvbox-theme-1.0.0.zip",
+          "sha256": "d736732b2bdf68f6ec463d7d86d2395e96c59c9f9854893229ed5599e0c3032a",
+          "size": 1570
+        }
+      }
+    },
+    {
+      "id": "solarized-light-theme",
+      "name": "Solarized Light Theme",
+      "version": "1.0.0",
+      "description": "Solarized Light: calm, low-contrast colours on cream for the interface and code, after Ethan Schoonover's Solarized palette.",
+      "author": "Graphyne",
+      "homepage": "https://github.com/mrsmirkk/graphyne-extensions/tree/main/extensions/solarized-light-theme",
+      "min_graphyne": "0.1.0-alpha.22",
+      "downloads": {
+        "any": {
+          "url": "https://github.com/mrsmirkk/graphyne-extensions/releases/download/solarized-light-theme-1.0.0/solarized-light-theme-1.0.0.zip",
+          "sha256": "8af5efa41c0a9270412b12003d949425b52b216718075de783828abb550b201d",
+          "size": 1607
+        }
+      }
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "version": "1.0.0",
+      "description": "Elixir language support: syntax highlighting (tree-sitter-elixir grammar), ElixirLS and Run (elixir).",
+      "author": "Graphyne",
+      "homepage": "https://github.com/mrsmirkk/graphyne-extensions/tree/main/extensions/elixir",
+      "permissions": [
+        "native"
+      ],
+      "downloads": {
+        "windows-x64": {
+          "url": "https://github.com/mrsmirkk/graphyne-extensions/releases/download/elixir-1.0.0/elixir-1.0.0-windows-x64.zip",
+          "sha256": "21668b20d6747b48fe57acd751d10f17533e3a5bf002404a0109b7ca8048caad",
+          "size": 160396
+        }
+      }
+    },
+    {
+      "id": "protocol-buffers",
+      "name": "Protocol Buffers",
+      "version": "1.0.0",
+      "description": "Protocol Buffers (.proto) support: syntax highlighting (tree-sitter-proto grammar) and the buf language server.",
+      "author": "Graphyne",
+      "homepage": "https://github.com/mrsmirkk/graphyne-extensions/tree/main/extensions/protocol-buffers",
+      "permissions": [
+        "native"
+      ],
+      "downloads": {
+        "windows-x64": {
+          "url": "https://github.com/mrsmirkk/graphyne-extensions/releases/download/protocol-buffers-1.0.0/protocol-buffers-1.0.0-windows-x64.zip",
+          "sha256": "3b337db4d14c41b5422b6ecdcfa0d489b4eaf53d73e45c9f13f0abb815877642",
+          "size": 19794
+        }
+      }
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "version": "1.0.0",
+      "description": "CMake support for CMakeLists.txt and .cmake files: syntax highlighting (tree-sitter-cmake grammar) and the cmake-language-server.",
+      "author": "Graphyne",
+      "homepage": "https://github.com/mrsmirkk/graphyne-extensions/tree/main/extensions/cmake",
+      "permissions": [
+        "native"
+      ],
+      "downloads": {
+        "windows-x64": {
+          "url": "https://github.com/mrsmirkk/graphyne-extensions/releases/download/cmake-1.0.0/cmake-1.0.0-windows-x64.zip",
+          "sha256": "c20f5eadb27ff5c2ce7d72c18f0bccfa9b73e282695c762bdf0630a4e432b607",
+          "size": 23308
+        }
+      }
     }
   ]
 }
